@@ -41,8 +41,8 @@
 
 ## 1. Клонировать репозиторий и открыть рабочую папку проекта
 
-- git clone "https://git.hits.tsu.ru/MikhailSakharov-Projects/adv-react-AdvancedFront_2026_1"
-- cd FirstTask
+- git clone "https://github.com/MrMikle/Medical-Information-System"
+- cd Medical-Information-System
 
 ## 2. Установить зависимости
 - npm install
